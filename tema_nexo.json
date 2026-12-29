@@ -1,0 +1,133 @@
+{
+  "name": "Tienda Nexo - Identidad Visual",
+  "dataColors": [
+    "#174A5B",
+    "#2A9D8F",
+    "#E76F51",
+    "#E9C46A",
+    "#457B9D",
+    "#263238",
+    "#8AB17D",
+    "#F4A261"
+  ],
+  "background": "#F2F4F5",
+  "foreground": "#263238",
+  "tableAccent": "#174A5B",
+  "good": "#2A9D8F",
+  "neutral": "#E9C46A",
+  "bad": "#E76F51",
+  "maximum": "#174A5B",
+  "center": "#2A9D8F",
+  "minimum": "#E76F51",
+  "null": "#CBD5E1",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Tahoma",
+      "color": "#174A5B"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Tahoma",
+      "color": "#263238"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Tahoma",
+      "color": "#174A5B"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Tahoma",
+      "color": "#263238"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "radius": 10
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#174A5B"
+              }
+            },
+            "fontFamily": "Tahoma"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F2F4F5"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "shape": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

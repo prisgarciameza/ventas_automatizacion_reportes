@@ -1,0 +1,52 @@
+﻿id_venta,fecha_venta,producto,categoria,cantidad,precio_unitario_ars,ciudad,canal,stock_disponible,estado_disponibilidad,calificacion,resena
+V001,2026-01-03,Auriculares Nova,Electrónica,2,18500,CABA,Web,18,Disponible,5.0,Llegó rápido y funciona perfecto
+V002,03/01/2026,Botella térmica,Hogar,1,12900,Morón,Local,7,Disponible,4.0,Buena calidad
+V003,2026-01-04,Mochila Urbana,Accesorios,1,32000,La Plata,Web,0,Sin stock,5.0,Muy cómoda
+V004,2026-01-05,Auriculares Nova,Electrónica,1,18500,CABA,Web,17,Disponible,,
+V005,05-01-2026,Lámpara LED,Hogar,3,8900,San Justo,Marketplace,12,Disponible,3.0,El embalaje podría mejorar
+V006,2026-01-06,Botella térmica,Hogar,2,12900,Morón,Local,5,Disponible,5.0,Excelente
+V007,2026-01-06,Cuaderno A5,Librería,4,4200,CABA,Web,30,Disponible,4.0,Práctico
+V008,2026-01-07,Mochila Urbana,Accesorios,1,32000,Ramos Mejía,Marketplace,0,Sin stock,,
+V009,2026-01-08,Auriculares Nova,Electrónica,1,18500, caba ,Web,16,Disponible,2.0,El sonido no era el esperado
+V010,2026-01-08,Lámpara LED,Hogar,2,8900,Morón,Local,9,Disponible,4.0,Cumple su función
+V011,2026-01-09,Cuaderno A5,Librería,5,4200,La Plata,Web,25,Disponible,5.0,Muy lindo
+V012,2026-01-10,Botella térmica,Hogar,1,12900,San Justo,marketplace ,4,Disponible,,
+V013,2026-01-10,Auriculares Nova,Electrónica,2,18500,CABA,Web,14,Disponible,4.0,Buen producto
+V014,2026-01-11,Mochila Urbana,Accesorios,2,32000,Morón,Local,0,Sin stock,3.0,No había todos los colores
+V015,2026-01-12,Lámpara LED,Hogar,1,8900,Ramos Mejía,Web,8,Disponible,5.0,Muy buena iluminación
+V016,2026-01-12,Cuaderno A5,Librería,3,4200,CABA,Local,22,Disponible,4.0,Correcto
+V017,2026-01-13,Auriculares Nova,Electrónica,1,18500,La Plata,Marketplace,13,Disponible,,
+V018,2026-01-14,Botella térmica,Hogar,2,12900,Morón,Web,2,Disponible,5.0,Conserva bien la temperatura
+V019,2026-01-15,Mochila Urbana,Accesorios,1,32000,CABA,Web,0,Sin stock,2.0,Demoró la entrega
+V020,2026-01-15, lámpara LED ,Hogar,4,8900,San Justo,Marketplace,6,Disponible,4.0,Buena relación precio calidad
+V021,2026-01-16,Cuaderno A5,Librería,2,4200,Ramos Mejía,Local,20,Disponible,5.0,Excelente papel
+V022,2026-01-17,Auriculares Nova,Electrónica,1,18500,Morón,Web,11,Disponible,3.0,Está bien
+V023,2026-01-18,Botella térmica,Hogar,1,12900,CABA,Marketplace,1,Disponible,4.0,Buen tamaño
+V024,2026-01-18,Mochila Urbana,Accesorios,1,32000,La Plata,Web,0,Sin stock,,
+V025,2026-01-19,Lámpara LED,Hogar,2,8900,CABA,Local,4,Disponible,5.0,La recomiendo
+V026,2026-01-20,Cuaderno A5,Librería,3,4200,Morón,Web,14,Disponible,4.0,Útil para estudiar
+V027,2026-01-20,Auriculares Nova,Electrónica,2,18500,San Justo,Marketplace,9,Disponible,1.0,Dejó de funcionar
+V028,2026-01-21,Botella térmica,Hogar,1,12900,Ramos Mejía,Local,0,Sin stock,5.0,Muy buena
+V029,2026-01-22,Mochila Urbana,Accesorios,1,32000,CABA,Web,0,Sin stock,4.0,Cómoda
+V030,2026-01-23,Lámpara LED,Hogar,1,8900,La Plata,Marketplace,3,Disponible,,
+V031,2026-01-24,Cuaderno A5,Librería,3,4.200,San Justo,Web,11,Disponible,5.0,Excelente
+V032,2026-01-25,Auriculares Nova,Electrónica,1,18500,CABA,Local,7,Disponible,4.0,Buen sonido
+V033,2026-01-26,Botella térmica,Hogar,2,12900,Morón,Web,0,Sin stock,3.0,Tapa algo dura
+V034,2026-01-27,Mochila Urbana,Accesorios,1,32000,Ramos Mejía,Marketplace,0,Sin stock,,
+V035,2026-01-28,Lámpara LED,Hogar,2,8900,CABA,Web,1,Disponible,4.0,Llegó en buen estado
+V036,2026-01-29,Cuaderno A5,Librería,4,4200,La Plata,Local,8,Disponible,5.0,Muy recomendable
+V037,2026-01-30,Auriculares Nova,Electrónica,1,18500,Morón,Marketplace,5,Disponible,2.0,Esperaba más
+V038,2026-01-31,Botella térmica,Hogar,1,12900,CABA,Web,0,Sin stock,4.0,Buen producto
+V039,2026-02-01,Mochila Urbana,Accesorios,1,32000,San Justo,Local,0,Sin stock,3.0,Pocas opciones
+V040,2026-02-02,Lámpara LED,Hogar,3,8900,Morón,Web,7,Disponible,5.0,Excelente luz
+V041,2026-02-03,Cuaderno A5,Librería,2,4200,CABA,Marketplace,18,Disponible,4.0,Bien
+V042,2026-02-04,Auriculares Nova,Electrónica,2,18500,La Plata,Web,3,Disponible,5.0,Muy buen sonido
+V043,2026-02-05,Botella térmica,Hogar,1,12900,Ramos Mejía,Local,0,Sin stock,,
+V044,2026-02-06,Mochila Urbana,Accesorios,1,32000,CABA,Marketplace,0,Sin stock,4.0,Buena mochila
+V045,2026-02-07,Lámpara LED,Hogar,2,8900,San Justo,Web,5,Disponible,3.0,Normal
+V046,2026-02-08,Cuaderno A5,Librería,5,4200,Morón,Local,13,Disponible,5.0,Me encantó
+V047,2026-02-09,Auriculares Nova,Electrónica,1,18500,CABA,Web,2,Disponible,,
+V048,2026-02-10,Botella térmica,Hogar,2,12900,La Plata,Marketplace,0,Sin stock,4.0,Conserva el frío
+V049,2026-02-11,Mochila Urbana,Accesorios,1,32000,Ramos Mejía,Web,0,Sin stock,2.0,Tardó bastante
+V050,2026-02-12,Lámpara LED,Hogar,1,8900,CABA,Local,4,Disponible,5.0,Muy práctica
+V005,05-01-2026,Lámpara LED,Hogar,3,8900,San Justo,Marketplace,12,Disponible,3.0,El embalaje podría mejorar

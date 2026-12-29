@@ -1,0 +1,17 @@
+﻿id_venta,fecha_venta,producto,categoria,cantidad,precio_unitario_ars,ciudad,canal,stock_disponible,estado_disponibilidad,calificacion,resena,motivo_revision
+V003,2026-01-04,Mochila Urbana,Accesorios,1,32000.0,La Plata,Web,0,Sin Stock,5.0,Muy cómoda,Venta registrada 'Sin Stock'
+V008,2026-01-07,Mochila Urbana,Accesorios,1,32000.0,Ramos Mejía,Marketplace,0,Sin Stock,,,Venta registrada 'Sin Stock'
+V014,2026-01-11,Mochila Urbana,Accesorios,2,32000.0,Morón,Local,0,Sin Stock,3.0,No había todos los colores,Venta registrada 'Sin Stock'
+V019,2026-01-15,Mochila Urbana,Accesorios,1,32000.0,Caba,Web,0,Sin Stock,2.0,Demoró la entrega,Venta registrada 'Sin Stock'
+V024,2026-01-18,Mochila Urbana,Accesorios,1,32000.0,La Plata,Web,0,Sin Stock,,,Venta registrada 'Sin Stock'
+V028,2026-01-21,Botella Térmica,Hogar,1,12900.0,Ramos Mejía,Local,0,Sin Stock,5.0,Muy buena,Venta registrada 'Sin Stock'
+V029,2026-01-22,Mochila Urbana,Accesorios,1,32000.0,Caba,Web,0,Sin Stock,4.0,Cómoda,Venta registrada 'Sin Stock'
+V033,2026-01-26,Botella Térmica,Hogar,2,12900.0,Morón,Web,0,Sin Stock,3.0,Tapa algo dura,Venta registrada 'Sin Stock'
+V034,2026-01-27,Mochila Urbana,Accesorios,1,32000.0,Ramos Mejía,Marketplace,0,Sin Stock,,,Venta registrada 'Sin Stock'
+V038,2026-01-31,Botella Térmica,Hogar,1,12900.0,Caba,Web,0,Sin Stock,4.0,Buen producto,Venta registrada 'Sin Stock'
+V039,2026-02-01,Mochila Urbana,Accesorios,1,32000.0,San Justo,Local,0,Sin Stock,3.0,Pocas opciones,Venta registrada 'Sin Stock'
+V043,2026-02-05,Botella Térmica,Hogar,1,12900.0,Ramos Mejía,Local,0,Sin Stock,,,Venta registrada 'Sin Stock'
+V044,2026-02-06,Mochila Urbana,Accesorios,1,32000.0,Caba,Marketplace,0,Sin Stock,4.0,Buena mochila,Venta registrada 'Sin Stock'
+V048,2026-02-10,Botella Térmica,Hogar,2,12900.0,La Plata,Marketplace,0,Sin Stock,4.0,Conserva el frío,Venta registrada 'Sin Stock'
+V049,2026-02-11,Mochila Urbana,Accesorios,1,32000.0,Ramos Mejía,Web,0,Sin Stock,2.0,Tardó bastante,Venta registrada 'Sin Stock'
+V005,2026-01-05,Lámpara Led,Hogar,3,8900.0,San Justo,Marketplace,12,Disponible,3.0,El embalaje podría mejorar,ID duplicado
