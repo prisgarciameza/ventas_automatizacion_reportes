@@ -46,7 +46,7 @@ flowchart TD
     I --> J
     
     J --> K["📊 Power BI Service<br/>(Actualización Programada - 07:30 AM)"]:::bi
-    K --> L["📈 Tablero Ejecutivo (2 Páginas)<br/>Resumen | Control de Stock y Reposición"] :::bi
+    K --> L["📈 Tablero Ejecutivo (2 Páginas)<br/>Resumen | Control de Stock y Reposición"]:::bi
 ```
 
 ---
