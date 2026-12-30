@@ -3,7 +3,8 @@
 ![Python](https://img.shields.io/badge/Python-3776AB)
 ![Pandas](https://img.shields.io/badge/Pandas-150458)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
-![Estado](https://img.shields.io/badge/Estado-En_desarrollo-orange)
+![Estado](https://img.shields.io/badge/Estado-Final-brightgreen)
+
 
 > **Analista de Datos:** Juana Priscila Garcia Meza  
 > **Nota:** Este proyecto utiliza un conjunto de datos sintético (`ventas_tienda_demo.csv`) creado con fines de demostración técnica y portafolio profesional.
@@ -75,6 +76,7 @@ flowchart TD
 │   ├── clean/                             # Datos aprobados listos para BI (ventas_limpio_actual.csv)
 │   └── revision/                          # Registros aislados en cuarentena para auditoría humana
 │
+├── iconos/                                # GIF de estrellas para las calificaciones del tablero
 ├── tablero_nexo/                          # Reporte interactivo de Power BI (.pbix) y capturas del dashboard
 ├── reportes/                              # Órdenes de compra y alertas de stock formateadas en Excel
 └── graficos/                              # Visualizaciones exportadas en alta resolución (PNG)
